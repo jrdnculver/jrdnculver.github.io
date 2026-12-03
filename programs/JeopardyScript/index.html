@@ -1,18 +1,1 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="app/style.css">
-    <title>Start Jeopardy</title>
-</head>
-<body id="index_body">
-    <h1 id="index_header">This is Culver Jeopardy</h1>
-    <button id="index_button" onclick="toBoard()">Start</button>
-</body>
-<script src="./models/dataset_template.js"></script>
-<script src="./models/jeopardy_board.js"></script>
-<script src="./models/jeopardy_keys.js"></script>
-<script src="./controller/data.js"></script>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101827"><title>Jeopardy | Coded Distortion</title><link rel="stylesheet" href="../../css/site.css"><script defer src="controller/game.js"></script></head><body><a class="skip" href="#main">Skip to content</a><header><nav class="wrap nav"><a class="brand" href="../../index.html"><span class="logo">&lt;/&gt;</span> Coded<span>Distortion</span></a><div class="links"><a href="../../index.html">Home</a><a href="../../programs/WeightLossAlgoritmWeb/index.html">Calories</a><a href="../../programs/JeopardyScript/index.html">Jeopardy</a></div></nav></header><main id="main" class="wrap"><p class="eyebrow">Games / 02</p><h1>Jeopardy</h1><p>Six categories. Thirty clues. How much do you know?</p><section class="panel"><div class="actions"><button id="new">New game</button><span id="status" role="status">Choose New game to begin.</span></div><div class="metrics"><div class="metric"><strong id="score">$0</strong><span>Score</span></div><div class="metric"><strong id="remaining">30</strong><span>Clues remaining</span></div></div><p class="note">Choose a clue, reveal the answer, then mark your response correct or incorrect. On smaller screens, scroll the board sideways.</p><div class="scroll"><div id="board" class="board"></div></div></section><dialog id="dialog"><p id="category" class="eyebrow"></p><h2 id="question"></h2><p id="answer" class="answer" hidden></p><div class="actions"><button id="reveal">Reveal answer</button><button id="correct" hidden>Correct</button><button id="wrong" class="secondary" hidden>Incorrect</button><button id="skip" class="secondary">Back to board</button></div></dialog></main><footer class="wrap">Coded Distortion <span>Independent web projects · Built for the browser</span></footer></body></html>
